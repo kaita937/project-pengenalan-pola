@@ -1,0 +1,25 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache & artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Large dataset & binary artifacts
+data/raw/
+data/processed/*.parquet
+models/*.joblib
+
+# Lecture materials
+materi/
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

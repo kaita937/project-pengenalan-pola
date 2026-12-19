@@ -1,0 +1,34 @@
+{
+  "1": {
+    "correct_file": "data/ID3V1T.wav",
+    "correct_path": "D:\\tumgas\\Kuliah\\Semester 5\\8. PENGENALAN POLA\\tugas\\project-pengenalan-pola\\data\\raw\\surah_ikhlas\\data\\ID3V1T.wav",
+    "error_file": "data/ID1V1F.wav",
+    "error_path": "D:\\tumgas\\Kuliah\\Semester 5\\8. PENGENALAN POLA\\tugas\\project-pengenalan-pola\\data\\raw\\surah_ikhlas\\data\\ID1V1F.wav",
+    "error_category": "qalqalah_akhir",
+    "error_explanation": "خطأ في قلقلة حرف الدال"
+  },
+  "2": {
+    "correct_file": "data/ID3V2T.wav",
+    "correct_path": "D:\\tumgas\\Kuliah\\Semester 5\\8. PENGENALAN POLA\\tugas\\project-pengenalan-pola\\data\\raw\\surah_ikhlas\\data\\ID3V2T.wav",
+    "error_file": "data/ID1V2F.wav",
+    "error_path": "D:\\tumgas\\Kuliah\\Semester 5\\8. PENGENALAN POLA\\tugas\\project-pengenalan-pola\\data\\raw\\surah_ikhlas\\data\\ID1V2F.wav",
+    "error_category": "qalqalah_akhir",
+    "error_explanation": "خطأ في قلقلة حرف الدال"
+  },
+  "3": {
+    "correct_file": "data/ID2V3T.wav",
+    "correct_path": "D:\\tumgas\\Kuliah\\Semester 5\\8. PENGENALAN POLA\\tugas\\project-pengenalan-pola\\data\\raw\\surah_ikhlas\\data\\ID2V3T.wav",
+    "error_file": "data/ID1V3F.wav",
+    "error_path": "D:\\tumgas\\Kuliah\\Semester 5\\8. PENGENALAN POLA\\tugas\\project-pengenalan-pola\\data\\raw\\surah_ikhlas\\data\\ID1V3F.wav",
+    "error_category": "qalqalah_sughra_ganda",
+    "error_explanation": "خطأ في قلقلة حرف الدال, خطأ في قلقلة حرف الدال"
+  },
+  "4": {
+    "correct_file": "data/ID3V4T.wav",
+    "correct_path": "D:\\tumgas\\Kuliah\\Semester 5\\8. PENGENALAN POLA\\tugas\\project-pengenalan-pola\\data\\raw\\surah_ikhlas\\data\\ID3V4T.wav",
+    "error_file": "data/ID1V4F.wav",
+    "error_path": "D:\\tumgas\\Kuliah\\Semester 5\\8. PENGENALAN POLA\\tugas\\project-pengenalan-pola\\data\\raw\\surah_ikhlas\\data\\ID1V4F.wav",
+    "error_category": "harakat_kufuwan",
+    "error_explanation": "خطأ في لفظ الضمة لحرف الفاء, خطأ في قلقلة حرف الدال"
+  }
+}

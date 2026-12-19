@@ -1,0 +1,100 @@
+{
+  "dataset": {
+    "total_samples": 1506,
+    "unique_participants": 384,
+    "n_total_features": 377,
+    "n_audio_features": 373,
+    "label_counts": {
+      "error": 851,
+      "correct": 655
+    },
+    "stage2_counts": {
+      "qalqalah_akhir": 431,
+      "qalqalah_sughra_ganda": 202,
+      "harakat_kufuwan": 174,
+      "makhraj_harakat_lain": 44
+    }
+  },
+  "stage1_best": {
+    "mode": "unified",
+    "classifier": "SVM (RBF)",
+    "reduction": "none",
+    "metrics": {
+      "accuracy": 0.8127490039840638,
+      "balanced_accuracy": 0.8031933692736879,
+      "precision": 0.8198970840480274,
+      "recall": 0.7297709923664122,
+      "f1": 0.7722132471728594,
+      "f1_macro": 0.806625225615742,
+      "roc_auc": 0.8738350032741005,
+      "train_error": 0.01427484172333393,
+      "cv_error": 0.1872509960159362
+    },
+    "per_verse_metrics": {
+      "1": {
+        "accuracy": 0.7142857142857143,
+        "balanced_accuracy": 0.714053751399776,
+        "precision": 0.7325581395348837,
+        "recall": 0.6702127659574468,
+        "f1": 0.7,
+        "f1_macro": 0.7136363636363636,
+        "roc_auc": 0.8031494960806272,
+        "train_error": 0.00727383996677815,
+        "cv_error": 0.2857142857142857
+      },
+      "2": {
+        "accuracy": 0.7973684210526316,
+        "balanced_accuracy": 0.7952885976845554,
+        "precision": 0.8095238095238095,
+        "recall": 0.7513812154696132,
+        "f1": 0.7793696275071633,
+        "f1_macro": 0.796010847816842,
+        "roc_auc": 0.8853382936783365,
+        "train_error": 0.002631578947368407,
+        "cv_error": 0.20263157894736838
+      },
+      "3": {
+        "accuracy": 0.7552083333333334,
+        "balanced_accuracy": 0.7376100628930817,
+        "precision": 0.7372262773722628,
+        "recall": 0.6352201257861635,
+        "f1": 0.6824324324324325,
+        "f1_macro": 0.7416399450297755,
+        "roc_auc": 0.8415094339622641,
+        "train_error": 0.001300816447396258,
+        "cv_error": 0.24479166666666663
+      },
+      "4": {
+        "accuracy": 0.8571428571428571,
+        "balanced_accuracy": 0.8190305325758331,
+        "precision": 0.8712871287128713,
+        "recall": 0.6929133858267716,
+        "f1": 0.7719298245614035,
+        "f1_macro": 0.8339649122807018,
+        "roc_auc": 0.9012924017409216,
+        "train_error": 0.0027467871769524034,
+        "cv_error": 0.1428571428571429
+      }
+    }
+  },
+  "stage2_best": {
+    "classifier": "Random Forest",
+    "metrics": {
+      "accuracy": 0.8472385428907168,
+      "balanced_accuracy": 0.6835787787115378,
+      "precision": 0.6304476889311194,
+      "recall": 0.6835787787115378,
+      "f1": 0.6549615658872776,
+      "f1_macro": 0.6549615658872776,
+      "train_error": 0.0014649963857557903,
+      "cv_error": 0.15276145710928324
+    },
+    "classes": [
+      "harakat_kufuwan",
+      "makhraj_harakat_lain",
+      "qalqalah_akhir",
+      "qalqalah_sughra_ganda"
+    ]
+  },
+  "elapsed_sec": 213.49
+}
